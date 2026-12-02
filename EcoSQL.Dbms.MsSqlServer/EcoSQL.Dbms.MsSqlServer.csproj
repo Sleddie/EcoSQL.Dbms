@@ -14,7 +14,7 @@
     <RepositoryUrl>https://github.com/Sleddie/EcoSQL.Dbms</RepositoryUrl>
     <PackageReleaseNotes># v0.1
 DBMS provider adapter to get MS SQL Server provider factory</PackageReleaseNotes>
-    <PackageTags>sql;database management system;db provider;ms sql server;net-10</PackageTags>
+    <PackageTags>sql;database;dbms;database-provider;ms-sql-server</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>

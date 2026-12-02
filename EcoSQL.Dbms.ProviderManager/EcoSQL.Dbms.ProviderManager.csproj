@@ -14,7 +14,7 @@
     <RepositoryUrl>https://github.com/Sleddie/EcoSQL.Dbms</RepositoryUrl>
     <PackageReleaseNotes># v0.1
 Aggregates DBMS provider adapters</PackageReleaseNotes>
-    <PackageTags>sql;database management system;db provider;net-10</PackageTags>
+    <PackageTags>sql;database;dbms;database-provider</PackageTags>
   </PropertyGroup>
 
   <ItemGroup>
