@@ -8,7 +8,7 @@
     <Authors>Sleddie</Authors>
     <Copyright>Copyright (c) 2026 Sleddie</Copyright>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <GenerateDocumentationFile>False</GenerateDocumentationFile>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Sleddie/EcoSQL.Dbms</RepositoryUrl>
