@@ -1,10 +1,17 @@
 # EcoSQL.Dbms.PostgreSql
 
-Needed to get Npgsql DbProviderFactory.
+Needed to get PostgreSQL (Npqsql) `DbProviderFactory`.
 
-### Supported platforms:
+---
+### Target frameworks:
 - .NET 10.0
 
-Depends on [EcoSQL.Connect] and [Npgsql] packages.
+### Dependencies
+| Package | Version |
+|---|---:|
+| [EcoSQL.Connect](https://www.nuget.org/packages/EcoSQL.Connect/1.3.0) | 1.3.0 (< 2.0.0) |
+| [Npgsql](https://www.nuget.org/packages/Npgsql/11.0.0) | 11.0.0 |
 
-Licensed under the MIT License. See [LICENSE.md] for details.
+---
+### License
+Licensed under the MIT License. See [LICENSE.md](LICENSE.md) for details.
