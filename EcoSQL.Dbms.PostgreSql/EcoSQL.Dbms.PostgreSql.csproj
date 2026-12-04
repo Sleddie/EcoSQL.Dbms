@@ -13,7 +13,7 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <RepositoryUrl>https://github.com/Sleddie/EcoSQL.Dbms</RepositoryUrl>
     <PackageReleaseNotes># v1.3
-New `DbmsProviderAdapter` methods implementation.</PackageReleaseNotes>
+Completed the `DbmsProviderAdapter` implementation.</PackageReleaseNotes>
     <PackageTags>sql;database;dbms;database-provider;postgresql</PackageTags>
   </PropertyGroup>
 
