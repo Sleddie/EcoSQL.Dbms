@@ -4,6 +4,7 @@ using System.Data.Common;
 
 namespace EcoSQL.Dbms.PostgreSql;
 
+/// <summary>Represents PostgreSQL DBMS provider adapter.</summary>
 public class PostgreSqlProviderAdapter : DbmsProviderAdapter
 {
     /// <inheritdoc/>
